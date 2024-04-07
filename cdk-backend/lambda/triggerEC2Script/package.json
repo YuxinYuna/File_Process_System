@@ -1,0 +1,17 @@
+{
+  "name": "triggerec2script",
+  "version": "1.0.0",
+  "description": "",
+  "main": "triggerEC2Script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-cdk/aws-iam": "^1.204.0",
+    "@aws-sdk/client-ec2": "^3.549.0",
+    "@aws-sdk/client-iam": "^3.549.0"
+  }
+}
