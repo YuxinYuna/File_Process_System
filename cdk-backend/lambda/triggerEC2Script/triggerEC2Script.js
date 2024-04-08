@@ -78,7 +78,10 @@ exports.handler = async (event) => {
   # Update DynamoDB record (assuming AWS CLI is configured with the necessary permissions)
   aws dynamodb update-item --table-name FileTable --key '{"id": {"S": "${id}"}}' --update-expression "SET output_file_path = :p" --expression-attribute-values '{":p": {"S": "s3://${bucketName}/${outputFileName}"}}'
   echo finish upload to dynamodb table
+  export PROCESS_STATUS="DONE"
+  echo $PROCESS_STATUS
   sudo shutdown -h now
+  
   `;
 
   const amiId = await findLatestAmi(); 
